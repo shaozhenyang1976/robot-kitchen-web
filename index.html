@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Robot Kitchen is a block-coding game where kids run a restaurant." />
+    <title>Robot Kitchen</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <style>
+      #boot-screen {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 0;
+        background: #f7f1e6;
+        color: #1c1915;
+        font-family: Verdana, "Trebuchet MS", sans-serif;
+        text-align: center;
+      }
+      #boot-screen[hidden] { display: none; }
+      .boot-art {
+        margin: 0;
+        font-size: 72px;
+        line-height: 1;
+        animation: boot-bob 1.4s ease-in-out infinite;
+      }
+      #boot-status, .noscript-note {
+        margin: 0;
+        max-width: 22rem;
+        font-size: 20px;
+      }
+      #boot-reload {
+        min-width: 44px;
+        min-height: 44px;
+        font: inherit;
+        font-size: 18px;
+      }
+      @keyframes boot-bob {
+        50% { transform: translateY(-6px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-art { animation: none; }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DM3TUzWH.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/phaser-DdPb76dd.js">
+    <link rel="modulepreload" crossorigin href="./assets/types-CWsrSVSs.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CMZ-9MiG.css">
+  </head>
+  <body>
+    <div id="boot-screen">
+      <p class="boot-art" aria-hidden="true">🍳</p>
+      <p id="boot-status">Loading</p>
+      <button id="boot-reload" type="button" hidden>Reload</button>
+      <noscript>
+        <style>#boot-screen > .boot-art, #boot-status, #boot-reload { display: none }</style>
+        <p class="boot-art">🍳</p>
+        <p class="noscript-note">Robot Kitchen needs JavaScript. Turn it on, then reload this page.</p>
+      </noscript>
+    </div>
+    <div id="app"></div>
+    <script>
+      ;(function () {
+        var reload = document.getElementById('boot-reload')
+        if (reload) reload.addEventListener('click', function () { location.reload() })
+        setTimeout(function () {
+          if (document.documentElement.dataset.gameStarted === '1') return
+          var status = document.getElementById('boot-status')
+          if (status) status.textContent = 'Still loading... check your connection'
+          if (reload) reload.hidden = false
+        }, 15000)
+      })()
+    </script>
+  </body>
+</html>

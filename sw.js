@@ -1,6 +1,6 @@
-/* Generated. Cache robot-kitchen-8b0b7ae945ed. */
-const CACHE = 'robot-kitchen-8b0b7ae945ed'
-const FILES = ["assets/blockly-GqrSFbaQ.js","assets/blocks-D7px6JAP.js","assets/editor-Cyg2Bksk.js","assets/index-BtonC7qh.css","assets/index-Cv0IfAHl.js","assets/phaser-DdPb76dd.js","assets/types-BRqPDArU.js","blockly-media/1x1.gif","blockly-media/click.mp3","blockly-media/delete-icon.svg","blockly-media/delete.mp3","blockly-media/disconnect.mp3","blockly-media/dropdown-arrow.svg","blockly-media/foldout-icon.svg","blockly-media/handclosed.cur","blockly-media/handdelete.cur","blockly-media/handopen.cur","blockly-media/pilcrow.png","blockly-media/quote0.png","blockly-media/quote1.png","blockly-media/resize-handle.svg","blockly-media/sprites.png","blockly-media/sprites.svg","favicon.svg","index.html","sfx/confused.mp3","sfx/laughter.mp3","sfx/uh-oh.mp3"]
+/* Generated. Cache robot-kitchen-21ec4bbddd69. */
+const CACHE = 'robot-kitchen-21ec4bbddd69'
+const FILES = ["assets/blockly-B62jM7gG.js","assets/blocks-DPTWjDAI.js","assets/editor-Bi_nrxk6.js","assets/index-5lwIQwkJ.js","assets/index-UJiirz4N.css","assets/phaser-DdPb76dd.js","assets/types-ttT_c5m0.js","blockly-media/1x1.gif","blockly-media/click.mp3","blockly-media/delete-icon.svg","blockly-media/delete.mp3","blockly-media/disconnect.mp3","blockly-media/dropdown-arrow.svg","blockly-media/foldout-icon.svg","blockly-media/handclosed.cur","blockly-media/handdelete.cur","blockly-media/handopen.cur","blockly-media/pilcrow.png","blockly-media/quote0.png","blockly-media/quote1.png","blockly-media/resize-handle.svg","blockly-media/sprites.png","blockly-media/sprites.svg","favicon.svg","index.html","sfx/confused.mp3","sfx/laughter.mp3","sfx/uh-oh.mp3"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
